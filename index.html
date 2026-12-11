@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Kanban Board</title>
+</head>
+<body>
+    <!--Div for kanban containers-->
+    <div class="app-container">
+
+        <div class="input-form-container">
+            <form class="add-item-form">
+                <input type="text" />
+                <button type="submit" class="add-item-button">Add Item</button>
+            </form>
+        </div>
+        <div class="kanban-column">
+            <h3>To Do</h3>
+            <div class="kanban-items"></div>
+        </div>
+        <div class="kanban-column">
+            <h3>Pending</h3>
+            <div class="kanban-items"></div>
+        </div>
+        <div class="kanban-column">
+            <h3>Completed</h3>
+            <div class="kanban-items"></div>
+        </div>
+    </div>
+    <!--Style sheet and JS call-->
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <script src="script.js"></script>
+</body>
+<footer>
+    <p>&copy; Developed by TomsITSolutions 2026</p></footer>
+</html>
