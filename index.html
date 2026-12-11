@@ -9,28 +9,29 @@
     <!--Div for kanban containers-->
     <div class="app-container">
 
-        <div class="input-form-container">
-            <form class="add-item-form">
-                <input type="text" />
-                <button type="submit" class="add-item-button">Add Item</button>
-            </form>
-        </div>
+
         <div class="kanban-column">
             <h3>To Do</h3>
-            <div class="kanban-items"></div>
+            <div id="todo-list" class="kanban-items"></div>
         </div>
         <div class="kanban-column">
             <h3>Pending</h3>
-            <div class="kanban-items"></div>
+            <div id="pending-list" class="kanban-items"></div>
         </div>
         <div class="kanban-column">
             <h3>Completed</h3>
-            <div class="kanban-items"></div>
+            <div id="completed-list" class="kanban-items"></div>
+        </div>
+        <div class="input-form-container">
+            <form class="add-item-form">
+                <input type="text" class="add-item-input" />
+                <button type="submit" class="add-item-button">Add Item</button>
+            </form>
         </div>
     </div>
     <!--Style sheet and JS call-->
-    <link rel="stylesheet" type="text/css" href="styles.css" />
-    <script src="script.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="app.js"></script>
 </body>
 <footer>
     <p>&copy; Developed by TomsITSolutions 2026</p></footer>
